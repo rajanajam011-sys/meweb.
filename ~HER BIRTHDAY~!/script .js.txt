@@ -1,0 +1,59 @@
+window.onload = function() {
+    // Show the cat animation and birthday message
+    setTimeout(function() {
+        document.getElementById("cat-animation").style.display = "block";
+    }, 1000);
+
+    // After cat animation, show the gate with message
+    setTimeout(function() {
+        document.getElementById("gate").style.display = "block";
+    }, 4000);
+
+    // After birthday message, show cake and knife
+    setTimeout(function() {
+        document.getElementById("cake-section").style.display = "block";
+        document.getElementById("knife").style.display = "block";
+        document.getElementById("cut-cake-btn").style.display = "block";
+    }, 8000);
+};
+
+// Cut the cake
+document.getElementById("cut-cake-btn").onclick = function() {
+    document.getElementById("cake").src = "https://media.giphy.com/media/3o6Zt5p7V7eFwsZ99i/giphy.gif"; // New image for cake cutting
+    document.getElementById("cake-section").innerHTML = "<p>Yay! Cake time! ??</p>";
+    // Show kisses after cutting the cake
+    setTimeout(function() {
+        document.getElementById("kisses-section").style.display = "block";
+    }, 2000);
+};
+
+// Show gifts after kisses
+setTimeout(function() {
+    document.getElementById("gifts-section").style.display = "block";
+}, 12000);
+
+// Open gift 1
+document.getElementById("gift-1").onclick = function() {
+    alert("You’re so beautiful and you’re the most perfect and precious girl in my life! ??");
+};
+
+// Open gift 2
+document.getElementById("gift-2").onclick = function() {
+    alert("You're my love, my life, my world, my princess, and my everything! ????");
+};
+
+// Show candles after gifts
+setTimeout(function() {
+    document.getElementById("candles-section").style.display = "block";
+}, 15000);
+
+// Show closing message
+setTimeout(function() {
+    document.getElementById("closing-message").style.display = "block";
+}, 18000);
+
+// Final gate closing
+setTimeout(function() {
+    document.getElementById("final-gate").style.display = "block";
+    document.getElementById("final-gate").innerHTML = "<p>See you, Saliha! ??</p>";
+}, 20000);

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday, Saliha!</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Big "1st January" text -->
+    <div id="date">
+        <p>1st January</p>
+    </div>
+
+    <!-- Heart background -->
+    <div id="heart-container">
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+    </div>
+
+    <!-- Animated Cat (Welcome) -->
+    <div id="cat-animation">
+        <img src="https://media.giphy.com/media/l2Je1W9W47H5diJ2w/giphy.gif" alt="Animated Cat">
+        <p id="cat-text">Happy Birthday Cutiee, Mwah! ??</p>
+    </div>
+
+    <!-- Gate opening & Birthday message -->
+    <div id="gate" class="hidden">
+        <p id="birthday-message">
+            I love you, my love. Merii jaan mera bachha, happy birthday to you. 
+            You’ve made my day, my life, the best. You’re the most precious thing I’ve got in my life. 
+            I love you so much and happy birthday! Stay with me forever, jaan. Mwahh! ??
+        </p>
+    </div>
+
+    <!-- Cake and Knife -->
+    <div id="cake-section" class="hidden">
+        <img id="cake" src="https://media.giphy.com/media/xT0xeJpnwR7juaXHJa/giphy.gif" alt="Cake Cutting">
+        <img id="knife" class="hidden" src="https://media.giphy.com/media/3o6gE5Zs69txXlcsqg/giphy.gif" alt="Knife">
+        <button id="cut-cake-btn" class="hidden">Cut the Cake! ??</button>
+    </div>
+
+    <!-- Kisses -->
+    <div id="kisses-section" class="hidden">
+        <p id="kisses-message">?????? Sending you all my love and kisses! ??????</p>
+    </div>
+
+    <!-- Gifts -->
+    <div id="gifts-section" class="hidden">
+        <div id="gift-box-1" class="gift-box">
+            <button id="gift-1">Open Gift 1 ??</button>
+        </div>
+        <div id="gift-box-2" class="gift-box">
+            <button id="gift-2">Open Gift 2 ??</button>
+        </div>
+    </div>
+
+    <!-- Candles -->
+    <div id="candles-section" class="hidden">
+        <img src="https://media.giphy.com/media/3o6Zt5p7V7eFwsZ99i/giphy.gif" alt="Burning Candles">
+    </div>
+
+    <!-- Closing Message -->
+    <div id="closing-message" class="hidden">
+        <p><strong>You're my baby, my kiddu ??????</strong></p>
+        <p><strong>Babe, TYSM for coming to see all these things. Mwahh! ??</strong></p>
+        <p><strong>Kuch special to nahi kar paya, par yehi sab kar sakta hun. I hope you like it. TYSM, babeee. Byyeee! ??</strong></p>
+    </div>
+
+    <!-- Final Gate Closing -->
+    <div id="final-gate" class="hidden">
+        <p>See you, Saliha! ??</p>
+    </div>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
